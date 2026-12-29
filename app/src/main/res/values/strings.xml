@@ -15,4 +15,5 @@
     <string name="dropdown_open">Dropdown expanded</string>
     <string name="dropdown_closed">Dropdown closed</string>
     <string name="contrast">Contrast</string>
+    <string name="navigate_to_app_settings">Navigate to app settings</string>
 </resources>

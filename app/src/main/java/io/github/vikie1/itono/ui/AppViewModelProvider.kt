@@ -5,6 +5,7 @@ import androidx.lifecycle.viewmodel.CreationExtras
 import androidx.lifecycle.viewmodel.initializer
 import androidx.lifecycle.viewmodel.viewModelFactory
 import io.github.vikie1.itono.ItonoApplication
+import io.github.vikie1.itono.ui.screen.ScreenManagerViewModel
 import io.github.vikie1.itono.ui.screen.home.HomeViewModel
 import io.github.vikie1.itono.ui.screen.settings.SettingsViewModel
 import io.github.vikie1.itono.ui.theme.ThemeViewModel
@@ -19,6 +20,9 @@ object AppViewModelProvider {
         }
         initializer {
             SettingsViewModel(itonoApplication().container.settingsRepository)
+        }
+        initializer {
+            ScreenManagerViewModel()
         }
     }
 }

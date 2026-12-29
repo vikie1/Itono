@@ -7,7 +7,7 @@ plugins {
 android {
     namespace = "io.github.vikie1.itono"
     compileSdk {
-        version = release(37)
+        version = release(37) { minorApiLevel = 2 }
     }
 
     defaultConfig {

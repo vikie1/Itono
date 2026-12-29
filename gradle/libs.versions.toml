@@ -10,6 +10,7 @@ kotlin = "2.5.0"
 composeBom = "2026.12.00"
 datastore = "1.3.0"
 navigation = "1.2.2"
+splashScreen = "1.2.0"
 
 [libraries]
 androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
@@ -34,6 +35,7 @@ androidx-material3-adaptive-navigation-suite = { group = "androidx.compose.mater
 androidx-datastore = { group = "androidx.datastore", name = "datastore-preferences", version.ref = "datastore" }
 androidx-navigation-runtime = { group = "androidx.navigation3", name = "navigation3-runtime", version.ref = "navigation" }
 androidx-navigation-ui = { group = "androidx.navigation3", name = "navigation3-ui", version.ref = "navigation" }
+androidx-splashscreen = { group = "androidx.core", name = "core-splashscreen", version.ref = "splashScreen" }
 
 [plugins]
 android-application = { id = "com.android.application", version.ref = "agp" }

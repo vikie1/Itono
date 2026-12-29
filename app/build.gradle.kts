@@ -54,6 +54,7 @@ dependencies {
     implementation(libs.androidx.datastore)
     implementation(libs.androidx.navigation.runtime)
     implementation(libs.androidx.navigation.ui)
+    implementation(libs.androidx.splashscreen)
 
     testImplementation(libs.junit)
     androidTestImplementation(platform(libs.androidx.compose.bom))
